@@ -1,0 +1,2 @@
+{"backup_id":"db-main","ts":"2026-12-01T10:00:00","rto_h":0.5,"rpo_h":0.25,"result":"ok"}
+{"backup_id":"archive","ts":"2026-12-05T10:00:00","rto_h":2,"rpo_h":1,"result":"fail"}

@@ -1,0 +1,7 @@
+{
+  "max_drill_age_days": 30,
+  "backups": [
+    {"id":"db-main","target_rto_h":1,"target_rpo_h":0.5},
+    {"id":"archive","target_rto_h":8,"target_rpo_h":24}
+  ]
+}
